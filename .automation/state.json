@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "max_daily_commits": 5,
+  "min_daily_commits": 1,
+  "last_run_date": "2026-11-30",
+  "last_successful_date": "2026-11-30",
+  "today_commit_count": 2,
+  "completed_topics": [
+    "01-java/01-beginner/01-string-and-array-basics"
+  ],
+  "notes": "Initial setup and Monday Java beginner module completed on 2026-11-30."
+}
